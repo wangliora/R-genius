@@ -1,0 +1,18 @@
+/.env
+/.venv/
+__pycache__/
+/backend/data/
+
+# Local environment, generated artifacts, and recovery work
+.env
+.env.*
+!.env.example
+/work/
+/outputs/
+node_modules/
+dist/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite3-*
+*.log
